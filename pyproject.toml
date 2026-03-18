@@ -96,5 +96,7 @@ project_id = "58614ad249194f79bce037b19259a6a7"
 
 [dependency-groups]
 dev = [
+    "pytest>=7.4.4",
+    "pytest-cov>=6.3.0",
     "ruff>=0.12.12",
 ]
